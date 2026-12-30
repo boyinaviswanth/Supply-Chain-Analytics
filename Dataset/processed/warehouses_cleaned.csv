@@ -1,0 +1,9 @@
+WAREHOUSE_ID,WAREHOUSE_NAME,CITY,STATE,COUNTRY,CAPACITY
+WH001,Hyderabad Central DC,Hyderabad,Telangana,India,18000
+WH002,Bengaluru Distribution Hub,Bengaluru,Karnataka,India,15000
+WH003,Mumbai West Hub,Mumbai,Maharashtra,India,16000
+WH004,Delhi North DC,Delhi,Delhi,India,14000
+WH005,Chennai South Hub,Chennai,Tamil Nadu,India,12000
+WH006,Pune Regional DC,Pune,Maharashtra,India,11000
+WH007,Kolkata East Hub,Kolkata,West Bengal,India,10000
+WH008,Ahmedabad West DC,Ahmedabad,Gujarat,India,9000

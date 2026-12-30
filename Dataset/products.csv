@@ -1,0 +1,101 @@
+PRODUCT_ID,PRODUCT_NAME,CATEGORY,SUB_CATEGORY,SUPPLIER_ID,UNIT_COST,UNIT_PRICE
+P0001,Audio Product 001,Electronics,Audio,SUP001,3766.43,6417.37
+P0002,Home Décor Product 002,Home & Kitchen,Home Décor,SUP002,2986.25,3671.06
+P0003,Stationery Product 003,Office Supplies,Stationery,SUP003,2708.4,3522.36
+P0004,Wellness Product 004,Personal Care,Wellness,SUP004,2136.62,3108.13
+P0005,Outdoor Gear Product 005,Sports & Outdoors,Outdoor Gear,SUP005,2273.55,3878.77
+P0006,Accessories Product 006,Electronics,Accessories,SUP006,1583.11,2646.76
+P0007,Kitchenware Product 007,Home & Kitchen,Kitchenware,SUP007,3135.31,5510.07
+P0008,Stationery Product 008,Office Supplies,Stationery,SUP008,1376.14,1674.3
+P0009,Grooming Product 009,Personal Care,Grooming,SUP009,1956.86,3180.93
+P0010,Outdoor Gear Product 010,Sports & Outdoors,Outdoor Gear,SUP010,1894.37,2804.08
+P0011,Computer Peripherals Product 011,Electronics,Computer Peripherals,SUP011,3981.61,6891.64
+P0012,Home Décor Product 012,Home & Kitchen,Home Décor,SUP012,2207.02,3448.5
+P0013,Furniture Product 013,Office Supplies,Furniture,SUP013,1480.65,2365.62
+P0014,Grooming Product 014,Personal Care,Grooming,SUP014,1083.23,1444.43
+P0015,Outdoor Gear Product 015,Sports & Outdoors,Outdoor Gear,SUP015,1540.42,2807.54
+P0016,Computer Peripherals Product 016,Electronics,Computer Peripherals,SUP016,1463.8,1767.86
+P0017,Storage Product 017,Home & Kitchen,Storage,SUP017,1450.66,1992.69
+P0018,Printing Product 018,Office Supplies,Printing,SUP018,3600.4,5904.47
+P0019,Haircare Product 019,Personal Care,Haircare,SUP019,,4488.51
+P0020,Fitness Product 020,Sports & Outdoors,Fitness,SUP020,493.27,853.28
+P0021,Computer Peripherals Product 021,Electronics,Computer Peripherals,SUP001,202.11,366.52
+P0022,Home Décor Product 022,Home & Kitchen,Home Décor,SUP002,2180.34,3072.11
+P0023,Stationery Product 023,Office Supplies,Stationery,SUP003,1130.31,1387.86
+P0024,Haircare Product 024,Personal Care,Haircare,SUP004,2620.32,4076.08
+P0025,Fitness Product 025,Sports & Outdoors,Fitness,SUP005,1755.52,2684.88
+P0026,Audio Product 026,Electronics,Audio,SUP006,602.87,892.34
+P0027,Kitchenware Product 027,Home & Kitchen,Kitchenware,SUP007,540.97,968.83
+P0028,Stationery Product 028,Office Supplies,Stationery,SUP008,3283.08,5742.1
+P0029,Grooming Product 029,Personal Care,Grooming,SUP009,3867.72,6342.64
+P0030,Outdoor Gear Product 030,Sports & Outdoors,Outdoor Gear,SUP010,2850.74,4872.8
+P0031,Computer Peripherals Product 031,Electronics,Computer Peripherals,SUP011,3102.27,5559.85
+P0032,Home Décor Product 032,Home & Kitchen,Home Décor,SUP012,2836.22,3797.02
+P0033,Printing Product 033,Office Supplies,Printing,SUP013,4055.97,7299.75
+P0034,Haircare Product 034,Personal Care,Haircare,SUP014,3912.2,6280.76
+P0035,Fitness Product 035,Sports & Outdoors,Fitness,SUP015,3716.83,4534.44
+P0036,Accessories Product 036,Electronics,Accessories,SUP016,2595.33,4220.35
+P0037,Home Décor Product 037,Home & Kitchen,Home Décor,SUP017,2202.51,3032.21
+P0038,Stationery Product 038,Office Supplies,Stationery,SUP018,2983.69,5058.88
+P0039,Wellness Product 039,Personal Care,Wellness,SUP019,1957.49,2963.59
+P0040,Fitness Product 040,Sports & Outdoors,Fitness,SUP020,1156.16,1709.35
+P0041,Audio Product 041,Electronics,Audio,SUP001,972.66,1185.67
+P0042,Kitchenware Product 042,Home & Kitchen,Kitchenware,SUP002,1210.45,1881.85
+P0043,Printing Product 043,Office Supplies,Printing,SUP003,2670.48,4727.55
+P0044,Grooming Product 044,Personal Care,Grooming,SUP004,3075.23,4136.25
+P0045,Sports Accessories Product 045,Sports & Outdoors,Sports Accessories,SUP005,984.02,1568.57
+P0046,Audio Product 046,Electronics,Audio,SUP006,1364.81,1750.64
+P0047,Kitchenware Product 047,Home & Kitchen,Kitchenware,SUP007,3449.05,5522.25
+P0048,Stationery Product 048,Office Supplies,Stationery,SUP008,1123.0,1672.15
+P0049,Haircare Product 049,Personal Care,Haircare,SUP009,2591.85,4193.8
+P0050,Fitness Product 050,Sports & Outdoors,Fitness,SUP010,1137.47,1852.91
+P0051,Audio Product 051,Electronics,Audio,SUP011,1202.34,1772.68
+P0052,Storage Product 052,Home & Kitchen,Storage,SUP012,2201.86,3835.75
+P0053,Printing Product 053,Office Supplies,Printing,SUP013,4473.46,7605.44
+P0054,Haircare Product 054,Personal Care,Haircare,SUP014,1371.07,2341.06
+P0055,Outdoor Gear Product 055,Sports & Outdoors,Outdoor Gear,SUP015,3857.97,6291.6
+P0056,Computer Peripherals Product 056,Electronics,Computer Peripherals,SUP016,4344.9,6550.91
+P0057,Home Décor Product 057,Home & Kitchen,Home Décor,SUP017,3109.34,5640.37
+P0058,Furniture Product 058,Office Supplies,Furniture,SUP018,1420.86,2018.0
+P0059,Haircare Product 059,Personal Care,Haircare,SUP019,3491.96,5537.96
+P0060,Outdoor Gear Product 060,Sports & Outdoors,Outdoor Gear,SUP020,4066.14,5688.51
+P0061,Audio Product 061,Electronics,Audio,SUP001,1693.11,2946.53
+P0062,Home Décor Product 062,Home & Kitchen,Home Décor,SUP002,4215.99,6439.15
+P0063,Printing Product 063,Office Supplies,Printing,SUP003,904.78,1669.98
+P0064,Grooming Product 064,Personal Care,Grooming,SUP004,2680.6,3442.99
+P0065,Sports Accessories Product 065,Sports & Outdoors,Sports Accessories,SUP005,2264.58,2873.58
+P0066,Audio Product 066,Electronics,Audio,SUP006,3555.19,4697.78
+P0067,Kitchenware Product 067,Home & Kitchen,Kitchenware,SUP007,759.43,985.93
+P0068,Furniture Product 068,Office Supplies,Furniture,SUP008,1787.76,3217.89
+P0069,Haircare Product 069,Personal Care,Haircare,SUP009,1478.22,2362.96
+P0070,Sports Accessories Product 070,Sports & Outdoors,Sports Accessories,SUP010,2048.73,3583.32
+P0071,Audio Product 071,Electronics,Audio,SUP011,4226.77,6689.42
+P0072,Home Décor Product 072,Home & Kitchen,Home Décor,SUP012,1248.5,2094.95
+P0073,Printing Product 073,Office Supplies,Printing,SUP013,3241.14,5378.95
+P0074,Grooming Product 074,Personal Care,Grooming,SUP014,,6921.29
+P0075,Sports Accessories Product 075,Sports & Outdoors,Sports Accessories,SUP015,850.31,1015.44
+P0076,Accessories Product 076,Electronics,Accessories,SUP016,1871.15,2299.96
+P0077,Home Décor Product 077,Home & Kitchen,Home Décor,SUP017,1683.38,2196.92
+P0078,Furniture Product 078,Office Supplies,Furniture,SUP018,1064.7,1351.11
+P0079,Wellness Product 079,Personal Care,Wellness,SUP019,4417.13,8067.57
+P0080,Sports Accessories Product 080,Sports & Outdoors,Sports Accessories,SUP020,3434.17,4837.4
+P0081,Computer Peripherals Product 081,Electronics,Computer Peripherals,SUP001,1862.5,3414.26
+P0082,Home Décor Product 082,Home & Kitchen,Home Décor,SUP002,4426.97,6137.72
+P0083,Stationery Product 083,Office Supplies,Stationery,SUP003,2363.13,3582.88
+P0084,Grooming Product 084,Personal Care,Grooming,SUP004,874.0,1236.51
+P0085,Outdoor Gear Product 085,Sports & Outdoors,Outdoor Gear,SUP005,694.65,992.4
+P0086,Computer Peripherals Product 086,Electronics,Computer Peripherals,SUP006,892.26,1076.05
+P0087,Kitchenware Product 087,Home & Kitchen,Kitchenware,SUP007,1351.84,1880.79
+P0088,Furniture Product 088,Office Supplies,Furniture,SUP008,982.73,1648.4
+P0089,Wellness Product 089,Personal Care,Wellness,SUP009,459.83,677.47
+P0090,Fitness Product 090,Sports & Outdoors,Fitness,SUP010,3926.39,6898.96
+P0091,Accessories Product 091,Electronics,Accessories,SUP011,1805.02,2486.02
+P0092,Kitchenware Product 092,Home & Kitchen,Kitchenware,SUP012,1242.36,1811.67
+P0093,Stationery Product 093,Office Supplies,Stationery,SUP013,2272.62,3889.45
+P0094,Wellness Product 094,Personal Care,Wellness,SUP014,3544.06,6180.77
+P0095,Outdoor Gear Product 095,Sports & Outdoors,Outdoor Gear,SUP015,1368.66,2402.47
+P0096,Audio Product 096,Electronics,Audio,SUP016,3126.5,5168.93
+P0097,Storage Product 097,Home & Kitchen,Storage,SUP017,548.09,676.15
+P0098,Stationery Product 098,Office Supplies,Stationery,SUP018,3461.52,4340.84
+P0099,Wellness Product 099,Personal Care,Wellness,SUP019,3514.55,5176.29
+P0100,Fitness Product 100,Sports & Outdoors,Fitness,SUP020,521.91,856.14
